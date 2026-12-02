@@ -6,7 +6,7 @@
 https://t.zsxq.com/MV7ea62)
 
 ## 支持
-![如果项目有帮到您，请给个赞赏支持下吧。](./PraiseMe.png)
+![如果项目有帮到您，请给个赞赏支持下吧。](./PraiseMe.png){: width="100px" height="100px"}
 
 <!--
 **javajianghu/javajianghu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
