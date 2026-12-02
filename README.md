@@ -5,6 +5,10 @@
 - 知识星球： [我正在「Java江湖」和朋友们讨论有趣的话题，你⼀起来吧？](
 https://t.zsxq.com/MV7ea62)
 
+## 支持
+如果项目有帮到您，请给个赞赏支持下吧。
+[](./PraiseMe.png)
+
 <!--
 **javajianghu/javajianghu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
